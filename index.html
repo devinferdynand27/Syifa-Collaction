@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H&M Style | Fashion & Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="promo-bar">Gratis Ongkir untuk Member | Daftar Sekarang</div>
+
+    <header>
+        <nav class="navbar">
+            <div class="menu-toggle">☰</div>
+            <div class="logo">PT SIFA COLLACTION</div>
+            <div class="nav-icons">
+                <span>🔍</span>
+                <span>👤</span>
+                <span>🛒 (0)</span>
+            </div>
+        </nav>
+        <ul class="sub-nav">
+            <li><a href="#">Wanita</a></li>
+            <li><a href="#">Pria</a></li>
+            <li><a href="#">Anak-anak</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+        </ul>
+    </header>
+
+    <section class="hero-hm">
+        <div class="hero-overlay">
+            <h2>NEW ARRIVALS</h2>
+            <p>Koleksi Musim Semi 2026</p>
+            <a href="#shop" class="btn-shop">Belanja Koleksi</a>
+        </div>
+    </section>
+
+    <section class="category-strip">
+        <div class="cat-item">Diskon s/d 50%</div>
+        <div class="cat-item">Keberlanjutan (Sustainability)</div>
+        <div class="cat-item">Lokasi Toko</div>
+    </section>
+
+    <main id="shop" class="container">
+        <h3 class="grid-title">Lihat Produk Kami</h3>
+        <div class="product-grid">
+            <div class="hm-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=500" alt="Product">
+                </div>
+                <div class="hm-info">
+                    <p class="p-name">Oversized Cotton Shirt</p>
+                    <p class="p-price">IDR 399.000</p>
+                    <div class="p-colors">
+                        <span class="dot white"></span>
+                        <span class="dot black"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="hm-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=500" alt="Product">
+                    <span class="tag-red">CONSCIOUS</span>
+                </div>
+                <div class="hm-info">
+                    <p class="p-name">High Waist Trousers</p>
+                    <p class="p-price">IDR 549.000</p>
+                </div>
+            </div>
+            <div class="hm-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=500" alt="Product">
+                </div>
+                <div class="hm-info">
+                    <p class="p-name">Premium Wool Jacket</p>
+                    <p class="p-price">IDR 1.299.000</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="about" class="sustainability-section">
+        <div class="sus-content">
+            <h3>Our Purpose</h3>
+            <p>Kami percaya pada masa depan fashion yang berkelanjutan. Dari bahan daur ulang hingga etika kerja yang adil.</p>
+            <a href="#" class="btn-link">Baca Laporan Perusahaan →</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <div>
+                <h4>BELANJA</h4>
+                <p>Wanita</p><p>Pria</p>
+            </div>
+            <div>
+                <h4>KORPORAT</h4>
+                <p>Karir</p><p>Tentang Kami</p>
+            </div>
+            <div>
+                <h4>BANTUAN</h4>
+                <p>Customer Service</p><p>Kontak</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Isi konten situs ini dilindungi hak cipta.</p>
+            <div class="logo-small">MODERN&CO</div>
+        </div>
+    </footer>
+
+</body>
+</html>
+<style>
+    :root {
+    --hm-red: #E50012; /* Warna aksen H&M */
+    --text-black: #222222;
+    --light-gray: #F4F4F4;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-black);
+    background-color: var(--white);
+}
+
+/* Promo Bar */
+.promo-bar {
+    background: var(--light-gray);
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* Header & Nav */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.logo span { color: var(--hm-red); }
+
+.sub-nav {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+    padding-bottom: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.sub-nav a { text-decoration: none; color: black; }
+
+/* Hero H&M Style */
+.hero-hm {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200') center/cover;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 8%;
+}
+
+.hero-overlay h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: white;
+}
+
+.hero-overlay p { color: white; margin-bottom: 20px; font-size: 18px; }
+
+.btn-shop {
+    background: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-shop:hover { background: var(--hm-red); color: white; }
+
+/* Category Strip */
+.category-strip {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Product Grid */
+.container { padding: 40px 4%; }
+
+.grid-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.img-box {
+    position: relative;
+    overflow: hidden;
+    background: var(--light-gray);
+}
+
+.img-box img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.hm-card:hover img { transform: scale(1.05); }
+
+.tag-red {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: var(--hm-red);
+    color: white;
+    padding: 4px 8px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.hm-info { padding: 15px 0; }
+.p-name { font-size: 14px; margin-bottom: 5px; }
+.p-price { font-weight: bold; font-size: 14px; }
+
+/* Section Sustainability (Profile) */
+.sustainability-section {
+    background-color: #E8F5E9; /* Hijau pucat estetik */
+    padding: 80px 4%;
+    text-align: center;
+}
+
+.sus-content h3 { font-family: 'Playfair Display', serif; font-size: 40px; margin-bottom: 10px; }
+.btn-link { color: black; font-weight: bold; text-decoration: underline; }
+
+/* Footer */
+footer {
+    padding: 60px 4%;
+    background: var(--light-gray);
+    margin-top: 50px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-links h4 { font-size: 14px; margin-bottom: 15px; }
+.footer-links p { font-size: 12px; margin-bottom: 8px; color: #666; }
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.logo-small { font-family: 'Playfair Display', serif; font-size: 20px; margin-top: 10px; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-overlay h2 { font-size: 40px; }
+    .sub-nav { display: none; } /* Hamburger menu diperlukan untuk mobile */
+}
+</style>
